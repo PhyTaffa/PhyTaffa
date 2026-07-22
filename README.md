@@ -19,7 +19,3 @@ I'm always interested in learning new programming paradigms, architectures, and 
 * AI Programming
 * Tools Development
 * Learning new programming paradigms
-
-## 📌 Featured Projects
-
-Check out my pinned repositories below to see what I've been working on.
