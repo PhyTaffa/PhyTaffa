@@ -1,20 +1,4 @@
-## Yellow peoples
-
-<!--
-**PhyTaffa/PhyTaffa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# Hi there 👋
+# Yellow peoples
 
 I'm a recent Game Development graduate from IADE with a passion for building games and writing clean, maintainable code. I enjoy designing scalable systems, applying design patterns, and continuously improving the way I approach software development.
 
@@ -22,25 +6,9 @@ I'm always interested in learning new programming paradigms, architectures, and 
 
 ## 🛠️ Tech Stack
 
-**Languages**
-
-* C++
-* C#
-* JavaScript
-* Lua
-* GDScript
-
-**Game Engines**
-
-* Unity (2022, 2023 & 6)
-* Unreal Engine 5
-* Godot 4
-
-**Tools**
-
-* Git
-* Jira
-* Trello
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,cs,js,lua,unity,unreal,godot,git" />
+</p>
 
 ## 🌱 Currently Interested In
 
@@ -55,4 +23,3 @@ I'm always interested in learning new programming paradigms, architectures, and 
 ## 📌 Featured Projects
 
 Check out my pinned repositories below to see what I've been working on.
-
